@@ -11,4 +11,10 @@ PUGH CHART
 
 # Product Architecture
 
+The product architecture of a split-flap clock is organized as a modular system that integrates time control, mechanical display, actuation, sensing, and power subsystems. At the core, a microcontroller works with a  accurately track time and generate control signals. These signals drive the actuation system, which typically consists of stepper motors or DC gear motors controlled through motor drivers to rotate the flap drums. The display mechanism is made up of multiple split-flap modules, each containing numbered flaps mounted on a rotating axle, arranged to display hours and minutes. To ensure precise positioning of the flaps, a sensing and feedback system using hall-effect sensors and magnets detects the home or reference position, enabling calibration and reliable operation. Power is supplied through a regulated DC power supply with optional battery backup for uninterrupted timekeeping, while all components are housed within a protective enclosure that provides structural support, alignment, and aesthetic appeal. This modular architecture allows easy maintenance, scalability, and reliable performance of the split-flap clock.
+
+#Function Clustering
+
+
+
 
