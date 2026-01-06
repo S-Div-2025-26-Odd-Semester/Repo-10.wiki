@@ -7,3 +7,8 @@ PUGH CHART
 
 #Selected Design
 
+<img width="303" height="381" alt="Screenshot 2026-01-04 131244" src="https://github.com/user-attachments/assets/de4aa499-87c1-4d59-99c2-430560bc89df" />
+
+# Product Architecture
+
+
