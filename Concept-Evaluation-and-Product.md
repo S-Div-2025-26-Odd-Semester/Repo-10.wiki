@@ -15,6 +15,12 @@ The product architecture of a split-flap clock is organized as a modular system 
 
 #Function Clustering
 
+<img width="532" height="333" alt="Screenshot 2026-01-06 110217" src="https://github.com/user-attachments/assets/058f513c-41c1-41bc-aabd-42b1e663e0a1" />
+
+#Subsystem List
+
+
+
 
 
 
