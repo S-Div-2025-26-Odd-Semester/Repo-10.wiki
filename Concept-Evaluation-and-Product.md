@@ -19,6 +19,10 @@ The product architecture of a split-flap clock is organized as a modular system 
 
 #Subsystem List
 
+<img width="334" height="126" alt="Screenshot 2026-01-06 110521" src="https://github.com/user-attachments/assets/65fb1237-1712-464f-b35b-1db753232bd1" />
+
+#Intraction Between 
+
 
 
 
