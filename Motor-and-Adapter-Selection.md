@@ -45,6 +45,7 @@ THE STEPPER MOTOR SELECTED HAS A TORQUE RATING GREATER THAN 6N-mm,WHICH IS SUFFI
 
 # 7.2 ADAPTER CALCULATIONS
 ## ADAPTER SELECTION
-POWER VALUE: 2*5*1.2=12V
+POWER VALUE: 5x0.2x3=7.5w
+             5v 2amp adapter 
 
 BASED ON THE POWER VSLUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS                                                                                                                                               
